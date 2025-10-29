@@ -1,8 +1,8 @@
 class Person:
-    def __init__(self, name: str, age: int):
-        self.name = name
-        self.age = age
+    def __init__(person, name: str, age: int):
+        person.name = name
+        person.age = age
 
-    def birthday(self) -> None:
+    def birthday(person) -> None:
         """Aumenta a idade da pessoa em 1 ano."""
-        self.age += 1
+        person.age += 1
