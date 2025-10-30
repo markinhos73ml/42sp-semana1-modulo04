@@ -13,35 +13,14 @@ virtual_env\Scripts\activate.bat # Ativa (Windows)
 #### caso a maquina virtual esteja na pasta do seu usuario, basta usar o '~/' como path, ao invés de retornar até a pasta do usuario ex: source ~/virtual_env/bin/activate # Ativa (Linux)
 
 
-## Evento ex01
-persons = {
-    "jean": "valjean",
-    "grace": "hopper",
-    "xavier": "niel",
-    "fifi": "brindacier"
-}
-print(format_names(persons))
-
-
-## Evento ex02
-class_3B = {
-    "marine": 18,
-    "jean": 15,
-    "coline": 8,
-    "luc": 9
-}
-class_3C = {
-    "quentin": 17,
-    "julie": 15,
-    "marc": 8,
-    "stephanie": 13
-}
-print(f"Average for class 3B: {average(class_3B)}.")
-print(f"Average for class 3C: {average(class_3C)}.")
-
-
 ## Evento ex03
-python3  ex03/convert.py 4
+python3  
+from operation import Operation
+t = Operation(11_222_00, 'ATM deposit')
+t
+print(t)
+
+
 <!-- 4.0 -->
 
 python3 ex03/convert.py hello

@@ -27,11 +27,11 @@ class Operation:
         """
         Representação técnica (útil para debug e logs).
         """
-        return f"Operation(cents={self.cents}, description='{self.description}', operation_type='{self.operation_type}')"
+        return f"Operation(cents={self.cents}, operation_type='{self.operation_type}', description='{self.description}')"
 
     def __str__(self) -> str:
         """
         Representação amigável para exibição.
         """
         formatted_value = format_cents(self.cents)
-        return f"{formatted_value} — {self.operation_type.upper()} — {self.description}"
+        return f"{formatted_value} ({self.description})"
