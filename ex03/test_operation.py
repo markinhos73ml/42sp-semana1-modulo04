@@ -1,11 +1,13 @@
 import pytest
 from operation import Operation
 
+
 def test_create_credit_operation():
     op = Operation(12345, "Depósito")
     assert op.cents == 12345
     assert op.operation_type == "credit"
     assert op.description == "Depósito"
+
 
 def test_create_debit_operation():
     op = Operation(-5000, "Pagamento de conta")
@@ -13,9 +15,11 @@ def test_create_debit_operation():
     assert op.operation_type == "debit"
     assert op.description == "Pagamento de conta"
 
+
 def test_zero_value_raises_value_error():
     with pytest.raises(ValueError):
         Operation(0, "Valor inválido")
+
 
 def test_repr_contains_all_attributes():
     op = Operation(1000, "Teste")

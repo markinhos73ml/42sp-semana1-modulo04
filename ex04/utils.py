@@ -8,7 +8,7 @@ def format_cents(valor: int) -> str:
 
     # Formata com separador de milhar e vírgula decimal
     valor_formatado = (
-        f"{abs(valor/100):,.2f}".replace(",", "v").replace(".", ",").replace("v", ".")
+        f"{abs(valor / 100):,.2f}".replace(",", "v").replace(".", ",").replace("v", ".")
     )
 
     return f"{sinal} R$ {valor_formatado}"

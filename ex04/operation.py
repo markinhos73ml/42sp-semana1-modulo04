@@ -15,13 +15,13 @@ class Operation:
         # Verifica se o valor é diferente de zero
         if cents == 0:
             raise ValueError("O valor de 'cents' deve ser diferente de zero.")
-        
+
         # Atribui os atributos principais
         self.cents = cents
         self.description = description
 
         # Define automaticamente o tipo da operação
-        self.operation_type = 'credit' if cents > 0 else 'debit'
+        self.operation_type = "credit" if cents > 0 else "debit"
 
     def __repr__(self) -> str:
         """
