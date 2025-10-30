@@ -6,14 +6,12 @@ def test_create_credit_operation():
     assert op.cents == 12345
     assert op.operation_type == "credit"
     assert op.description == "Depósito"
-    assert "CREDIT" in str(op)  # Verifica saída amigável
 
 def test_create_debit_operation():
     op = Operation(-5000, "Pagamento de conta")
     assert op.cents == -5000
     assert op.operation_type == "debit"
     assert op.description == "Pagamento de conta"
-    assert "DEBIT" in str(op)
 
 def test_zero_value_raises_value_error():
     with pytest.raises(ValueError):

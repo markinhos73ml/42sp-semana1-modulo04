@@ -18,13 +18,9 @@ python3
 from operation import Operation
 t = Operation(11_222_00, 'ATM deposit')
 t
+<!-- Operation(cents=1122200, operation_type='credit', description='ATM deposit') -->
 print(t)
-
-
-<!-- 4.0 -->
-
-python3 ex03/convert.py hello
-<!-- conversion impossible -->
+<!-- [+] R$ 11.222,00 (ATM deposit) -->
 
 
 ## Evento ex04
