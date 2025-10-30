@@ -24,28 +24,20 @@ print(t)
 
 
 ## Evento ex04
-python3 ex04/read_file.py ./unknown_file.txt
-<!-- Erro: Arquivo não encontrado. -->
+python3 
+from account import Account
+ac = Account(123, '123.456.789-01')
+ac
+<!-- Account(123, '123.456.789-01') -->
+print(ac)
+<!-- 
+Account: 123
+Balance: [+] R$ 0,00
+-->
+ac.deposit(1122200, 'ATM deposit')
+ac.statement()
+<!-- 
+[+] R$ 11.222,00 (ATM deposit)
+Balance: [+] R$ 11.222,00
+-->
 
-python3 ex04/read_file.py /bin/
-<!-- Erro: O argumento enviado é um diretório. -->
-
-# cria um arquivo e remove permissões de acesso:
-touch ex04/forbidden.txt && chmod 000 ex04/forbidden.txt
-
-python3 ex04/read_file.py ex04/forbidden.txt
-<!-- Erro inesperado: PermissionError -->
-
-# cria um arquivo com codificação inválida
-echo '\x80abc' > ex04/invalid.txt
-
-python3 ex04/read_file.py ex04/invalid.txt
-<!-- Erro inesperado: UnicodeDecodeError -->
-
-
-## Evento ex05
-pytest ex05/test_calculator.py
-
-
-## Evento ex06
-pytest ex06/test_password_validator.py
